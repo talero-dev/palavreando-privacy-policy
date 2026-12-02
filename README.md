@@ -1,14 +1,10 @@
 # Política de Privacidade — Palavreando
 
-**Última atualização:** 2 de dezembro de 2026
+**Última atualização:** 19 de outubro de 2026
 
 Esta política explica quais dados o aplicativo **Palavreando** (pacote `com.talero.palavreando`,
 doravante "o aplicativo") coleta, como os utiliza e com quem os compartilha. Ela se aplica
 exclusivamente a este aplicativo, distribuído pelo Google Play.
-
-O aplicativo é publicado por **Individual Entrepreneur LEU KRASOUSKI**, empresário individual
-que atua sob o nome comercial **Talero Apps**, estabelecido em Tbilisi, Geórgia (dados completos na
-seção 11).
 
 ---
 
@@ -69,10 +65,6 @@ Espaço Econômico Europeu e no Reino Unido, no GDPR. As bases legais são:
 - **Legítimo interesse** — métricas de uso, diagnóstico de falhas, prevenção a fraude e exibição de anúncios não personalizados;
 - **Consentimento** — anúncios personalizados, quando aplicável. No Espaço Econômico Europeu e no Reino Unido o consentimento é solicitado por meio da plataforma de mensagens de privacidade do Google antes da exibição de anúncios personalizados, e pode ser revogado a qualquer momento.
 
-A Talero Apps está estabelecida na Geórgia, fora da União Europeia, do Espaço Econômico Europeu
-e do Reino Unido, e não designou representante nos termos do art. 27 do GDPR nem do art. 27 do
-UK GDPR. Você pode entrar em contato diretamente com o controlador pelo e-mail talero.dev@gmail.com.
-
 ## 7. Seus direitos e controles
 
 Você pode, a qualquer momento:
@@ -104,11 +96,9 @@ meio da descrição do aplicativo no Google Play.
 
 ## 11. Contato
 
-- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, empresário individual que atua sob o nome comercial Talero Apps, estabelecido em Tbilisi, Geórgia — inscrito no Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501.
-- **Endereço postal:** disponível mediante solicitação pelo e-mail talero.dev@gmail.com.
-- **E-mail para assuntos de privacidade:** talero.dev@gmail.com
+**Controlador dos dados:** Talero
 
-As mensagens que você nos enviar por e-mail são tratadas pela Talero Apps na Geórgia.
+**E-mail para assuntos de privacidade:** talero.dev@gmail.com
 
 Responderemos às solicitações de titulares no prazo previsto na legislação aplicável.
 
