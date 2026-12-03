@@ -6,9 +6,9 @@ Esta política explica quais dados o aplicativo **Palavreando** (pacote `com.tal
 doravante "o aplicativo") coleta, como os utiliza e com quem os compartilha. Ela se aplica
 exclusivamente a este aplicativo, distribuído pelo Google Play.
 
-O aplicativo é publicado por **Leu Krasouski, que atua sob o nome comercial Talero Apps**,
-estabelecido em Varsóvia, Polônia (endereço postal disponível mediante solicitação em
-talero.dev@gmail.com). Dados de contato completos na seção 11.
+O aplicativo é publicado por **Leu Krasouski, que atua sob o nome comercial Talero Apps**
+(empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009), com endereço em
+ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia. Dados de contato completos na seção 11.
 
 ---
 
@@ -108,7 +108,7 @@ meio da descrição do aplicativo no Google Play.
 
 ## 11. Contato
 
-- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps — Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com).
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009) — ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia.
 - **E-mail para assuntos de privacidade:** talero.dev@gmail.com
 
 Responderemos às solicitações de titulares no prazo previsto na legislação aplicável.
