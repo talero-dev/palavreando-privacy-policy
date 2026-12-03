@@ -1,10 +1,14 @@
 # Política de Privacidade — Palavreando
 
-**Última atualização:** 19 de outubro de 2026
+**Última atualização:** 3 de dezembro de 2026
 
 Esta política explica quais dados o aplicativo **Palavreando** (pacote `com.talero.palavreando`,
 doravante "o aplicativo") coleta, como os utiliza e com quem os compartilha. Ela se aplica
 exclusivamente a este aplicativo, distribuído pelo Google Play.
+
+O aplicativo é publicado por **Leu Krasouski, que atua sob o nome comercial Talero Apps**,
+estabelecido em Varsóvia, Polônia (endereço postal disponível mediante solicitação em
+talero.dev@gmail.com). Dados de contato completos na seção 11.
 
 ---
 
@@ -65,6 +69,14 @@ Espaço Econômico Europeu e no Reino Unido, no GDPR. As bases legais são:
 - **Legítimo interesse** — métricas de uso, diagnóstico de falhas, prevenção a fraude e exibição de anúncios não personalizados;
 - **Consentimento** — anúncios personalizados, quando aplicável. No Espaço Econômico Europeu e no Reino Unido o consentimento é solicitado por meio da plataforma de mensagens de privacidade do Google antes da exibição de anúncios personalizados, e pode ser revogado a qualquer momento.
 
+O controlador está estabelecido na União Europeia (Polônia); por isso, não é necessário designar
+representante na União Europeia nos termos do art. 27 do GDPR. Você pode apresentar reclamação à
+autoridade de controle polonesa — o Presidente do Escritório de Proteção de Dados Pessoais (Prezes
+Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl)) — ou à autoridade de
+proteção de dados do seu país na UE/EEE. Não foi designado representante no Reino Unido nos termos do
+art. 27 do UK GDPR; usuários no Reino Unido podem entrar em contato diretamente com o controlador
+pelo e-mail talero.dev@gmail.com.
+
 ## 7. Seus direitos e controles
 
 Você pode, a qualquer momento:
@@ -96,9 +108,8 @@ meio da descrição do aplicativo no Google Play.
 
 ## 11. Contato
 
-**Controlador dos dados:** Talero
-
-**E-mail para assuntos de privacidade:** talero.dev@gmail.com
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps — Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com).
+- **E-mail para assuntos de privacidade:** talero.dev@gmail.com
 
 Responderemos às solicitações de titulares no prazo previsto na legislação aplicável.
 
